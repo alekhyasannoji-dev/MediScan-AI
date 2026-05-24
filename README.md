@@ -1,2 +1,5 @@
-# MediScan-AI
-Advanced AI classification for brain, breast, kidney, and more. Supporting clinicians with faster, accurate early detection tools.
+# Firebase Studio
+
+This is a NextJS starter in Firebase Studio.
+
+To get started, take a look at src/app/page.tsx.
